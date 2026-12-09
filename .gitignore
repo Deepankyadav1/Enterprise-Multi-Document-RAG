@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Frontend
+node_modules/
+dist/
+
+# Documents and data
+data/processed/*
+!data/processed/.gitkeep
+
+# IDE
+.vscode/
+
+# Logs
+*.log
